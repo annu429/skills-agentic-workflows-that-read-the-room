@@ -15,6 +15,7 @@ network:
     - github.blog
     - blog.github.com
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -36,14 +37,16 @@ safe-outputs:
 
 Read `notes/mona-notes.md` and follow those editorial instructions.
 
-Fetch and review both of these official sources:
+Fetch and review these sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Update `site/content/github-info.md` with a concise, practical summary of meaningful recent
 GitHub news. Preserve Mona's existing editorial angle and keep the content useful for developers.
-Mention the source whenever a change comes from the GitHub Blog or GitHub Changelog.
+Mention the source whenever a change comes from the GitHub Blog, GitHub Changelog, or
+Awesome Copilot workflows.
 
 Only create a pull request when the fetched sources provide a meaningful update that is not
 already represented in the file. Make the smallest change needed to improve
